@@ -5,9 +5,9 @@ local term = vars.term
 hl.bind("ALT + Return",         hl.dsp.exec_cmd(term))
 hl.bind("ALT + Shift + Return", hl.dsp.exec_cmd(term))
 
-hl.bind("ALT + space", hl.dsp.exec_cmd(
-  "footclient --app-id=launcher luajit " .. os.getenv("HOME") .. "/.config/hypr/fl.lua"
-))
+-- hl.bind("ALT + space", hl.dsp.exec_cmd(
+--   "footclient --app-id=launcher luajit " .. os.getenv("HOME") .. "/.config/hypr/fl.lua"
+-- ))
 
 -- hl.bind("ALT + Tab",   hl.dsp.exec_cmd(vars.menuWindow))
 -- hl.bind("ALT + r",     hl.dsp.exec_cmd(vars.menuRun))
@@ -42,7 +42,7 @@ hl.bind("ALT + mouse:272", hl.dsp.window.drag(),    { mouse = true })
 hl.bind("ALT + mouse:273", hl.dsp.window.resize(), { mouse = true })
 
 -- sway: bindsym Print exec grim ~/Pictures/Screenshots/<date>.png
-hl.bind("Print", hl.dsp.exec_cmd("grim ~/Pictures/Screenshots/$(date '+%d%m%y-%H%M%s').png"))
+-- hl.bind("Print", hl.dsp.exec_cmd("grim ~/Pictures/Screenshots/$(date '+%d%m%y-%H%M%s').png"))
 
 -- Focus
 hl.bind("ALT + h", hl.dsp.focus({ direction = "left" }))
