@@ -15,7 +15,7 @@ export GPG_TTY=$(tty)
 
 export SUDO_PROMPT="passwd: "
 export TERMINAL="foot"
-export BROWSER="helium-browser"
+export BROWSER="librewolf"
 export VISUAL="nvim"
 export EDITOR="nvim"
 
