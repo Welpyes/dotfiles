@@ -4,12 +4,12 @@ hl.config({
         gaps_out    = 10, 
         border_size = 2,  
         col = {
-            active_border   = "rgb(c0caf5)",
+            active_border   = "rgb(7199ee)",
             inactive_border = "rgb(171823)",
         },
     },
     decoration = {
-        rounding       = 0, 
+        -- rounding       = 0, 
         -- rounding_power = 2,
         dim_inactive = true,
         dim_strength = 0.2,
