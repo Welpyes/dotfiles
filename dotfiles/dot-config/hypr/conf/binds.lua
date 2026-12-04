@@ -69,6 +69,12 @@ for i = 1, 10 do
     hl.bind("ALT + Shift + " .. key, hl.dsp.window.move({ workspace = i }))
 end
 
+hl.gesture({
+  fingers = 3,
+  direction = "horizontal",
+  action = "workspace",
+})
+
 -- Resize (sway: resize grow/shrink <axis> 20px).
 -- Hyprland 0.57.2: dsp.window.resize takes a table { x, y, relative?, window? }.
 hl.bind("CTRL + ALT + h", hl.dsp.window.resize({ x = 20,  y = 0, relative = true }))

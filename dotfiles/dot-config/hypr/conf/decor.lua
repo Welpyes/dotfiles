@@ -9,15 +9,15 @@ hl.config({
         },
     },
     decoration = {
-        rounding       = 10, 
-        rounding_power = 2,
+        rounding       = 0, 
+        -- rounding_power = 2,
         dim_inactive = true,
         dim_strength = 0.2,
         blur = {
-            enabled = false,
+            enabled = true,
             size    = 5,     
             passes  = 2,     
-            noise   = 0.1,   
+            noise   = 0,
             xray    = true,  
         },
         shadow = {
