@@ -5,11 +5,11 @@ local term = vars.term
 hl.bind("ALT + Return",         hl.dsp.exec_cmd(term))
 hl.bind("ALT + Shift + Return", hl.dsp.exec_cmd(term))
 
-hl.bind("ALT + space", hl.dsp.exec_cmd(
-  "footclient --app-id=launcher luajit " .. os.getenv("HOME") .. "/.config/hypr/fl.lua"
-))
+-- hl.bind("ALT + space", hl.dsp.exec_cmd(
+--   "footclient --app-id=launcher luajit " .. os.getenv("HOME") .. "/.config/hypr/fl.lua"
+-- ))
 
--- hl.bind("ALT + Tab",   hl.dsp.exec_cmd(vars.menuWindow))
+hl.bind("ALT + space",   hl.dsp.exec_cmd(vars.menu))
 -- hl.bind("ALT + r",     hl.dsp.exec_cmd(vars.menuRun))
 
 hl.bind("ALT + e", hl.dsp.exec_cmd(vars.fileManager))
@@ -73,6 +73,12 @@ hl.gesture({
   fingers = 3,
   direction = "horizontal",
   action = "workspace",
+})
+
+hl.gesture({
+  fingers = 3,
+  direction = "down",
+  action = "close"
 })
 
 -- Resize (sway: resize grow/shrink <axis> 20px).

@@ -3,4 +3,5 @@ return {
     mod         = "ALT",
     term        = "footclient",
     fileManager = "pcmanfm-qt",
+    menu = "fuzzel"
 }

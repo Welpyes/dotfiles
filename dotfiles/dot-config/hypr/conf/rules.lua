@@ -23,3 +23,9 @@ hl.window_rule({
   match = { initial_title = "(?i).*(adobe|photoshop).*" },
   ["hyprbars:no_bar"] = true,
 })
+ 
+hl.layer_rule({
+  match = { namespace = "^launcher$" },
+  blur = true,
+  ignore_alpha = 0.5,
+})
