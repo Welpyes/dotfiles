@@ -2,6 +2,11 @@
 ## ZSH Options
 ##
 
+if [[ ! -f $HOME/.cache/zsh/.zhistory ]]; then
+  mkdir $HOME/.cache/zsh/ -p
+  touch $HOME/.cache/zsh/.zhistory
+fi
+
 # Initialize completion system
 autoload -Uz compinit
 compinit

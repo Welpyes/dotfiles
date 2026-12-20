@@ -9,8 +9,8 @@ hl.config({
         },
     },
     decoration = {
-        -- rounding       = 0, 
-        -- rounding_power = 2,
+        rounding       = 2, 
+        rounding_power = 5,
         dim_inactive = true,
         dim_strength = 0.2,
         blur = {
@@ -31,4 +31,4 @@ hl.config({
     },
 })
 
-hl.animation({ leaf = "global", enabled = true, speed = 4, bezier = "default" })
+hl.animation({ leaf = "global", enabled = true, speed = 2, bezier = "default" })
