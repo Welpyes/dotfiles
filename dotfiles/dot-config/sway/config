@@ -9,13 +9,15 @@ set $term foot
 floating_modifier $mod 
 
 ### Output
-output * mode 1366x768@60Hz 
+output * bg ~/.config/sway/wallpapers/kazusa-aestethyeah.jpeg fill mode 1366x768@60Hz 
 seat * xcursor_theme Kyoyama-Kazusa 16
 
 Xwayland enable
 
 # exec systemctl --user import-environment WAYLAND_DISPLAY SWAY_SOCK
 # exec dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP=sway SWAY_SOCK
+exec dbus-update-activation-environment --all
+exec gnome-keyring-daemon --start --components=secrets
 # exec systemctl --user start sway-session.target
 
 ### Gaps & Padding
@@ -37,21 +39,21 @@ default_border pixel 2
 #    Eye Candies   #
 ####################
 
-blur enable
-blur_xray enable
-blur_passes 2
-blur_radius 5
-blur_noise 0
-
-shadows enable
-shadows_on_csd enable
-shadow_blur_radius 10
-shadow_offset 0 0
-shadow_color #00000099
-
-default_dim_inactive 0.1
-corner_radius 2
-animation_duration_ms 200
+# blur enable
+# blur_xray enable
+# blur_passes 2
+# blur_radius 5
+# blur_noise 0
+#
+# shadows enable
+# shadows_on_csd enable
+# shadow_blur_radius 10
+# shadow_offset 0 0
+# shadow_color #00000099
+#
+# default_dim_inactive 0.1
+# corner_radius 2
+# animation_duration_ms 200
 
 ####################
 #   Applications   #
@@ -60,10 +62,10 @@ animation_duration_ms 200
 bindsym $alt+Return       exec $term
 bindsym $alt+Shift+Return exec $term
 
-# bindsym $alt+space       exec fuzzel
-bindsym $alt+space       exec noctalia msg panel-toggle launcher
+bindsym $alt+space       exec fuzzel
+# bindsym $alt+space       exec noctalia msg panel-toggle launcher
 
-bindsym $alt+e       exec luciole
+bindsym $alt+e       exec pcmanfm
 
 ####################
 #   Window mgmt    #
@@ -159,7 +161,8 @@ input "type:pointer" {
 }
 
 exec autotiling-rs
-exec noctalia
+exec waybar
+# exec noctalia
 # exec pcmanfm-qt --desktop
 # exec pipewire
 # exec pactl load-module module-null-sink sink_name=virtual_mic
