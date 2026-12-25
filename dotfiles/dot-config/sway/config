@@ -9,7 +9,7 @@ set $term foot
 floating_modifier $mod 
 
 ### Output
-output * bg ~/.config/sway/wallpapers/kazusa-aestethyeah.jpeg fill mode 1366x768@60Hz 
+output * mode 1366x768@60Hz 
 seat * xcursor_theme Kyoyama-Kazusa 16
 
 Xwayland enable
@@ -162,6 +162,7 @@ input "type:pointer" {
 
 exec autotiling-rs
 exec waybar
+exec waypaper --restore
 # exec noctalia
 # exec pcmanfm-qt --desktop
 # exec pipewire
